@@ -1,0 +1,4 @@
+/* Convenience loader: import existing CSS in assets/css/styles.css
+   This file fixes older index.html files that reference assets/styles.css
+*/
+@import './css/styles.css';
